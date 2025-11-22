@@ -1,0 +1,51 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Builds
+dist/
+build/
+out/
+.vite/
+.cache/
+.esbuild/
+*.tsbuildinfo
+
+# Coverage
+coverage/
+coverage-final.json
+.nyc_output/
+
+# Environment variables
+.env
+.env.*.local
+.env.local
+.env.test
+
+# Logs and runtime files
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Packages and archives
+*.tgz
+
+# Misc
+*.local
+*.bak
